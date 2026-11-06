@@ -603,15 +603,15 @@ Ask your bank or broker: *"Can I add a POD/TOD beneficiary to this account?"* It
 
 ### Gaming Accounts
 
-*Some gaming accounts have real monetary value — skins, in-game currency, rare items, or the accounts themselves.*
+*Most platform accounts (Steam, PlayStation Network, Xbox, Nintendo) are **non-transferable** under the platforms' terms of service: the account itself generally cannot be sold, inherited, or handed over. Some individual items or currencies can occasionally be sold on secondary markets. Before listing a value, check each platform's terms of service or search "(platform name) transfer on death", and note what the estate can actually do (close the account, request a refund of a wallet balance, download purchases or saves, or pass on login access only where the terms allow it).*
 
-| Platform | Username | Approximate Value | What To Do |
-|----------|---------|------------------|-----------|
-| Steam | `_______________` | `_______________` | `_______________` |
-| PlayStation | `_______________` | `_______________` | `_______________` |
-| Xbox | `_______________` | `_______________` | `_______________` |
-| Nintendo | `_______________` | `_______________` | `_______________` |
-| `_______________` | `_______________` | `_______________` | `_______________` |
+| Platform | Username | Transferable? (per ToS) | Approximate Value (items/currency only) | What To Do |
+|----------|---------|------------------------|------------------------------------------|-----------|
+| Steam | `_______________` | `_______________` | `_______________` | `_______________` |
+| PlayStation | `_______________` | `_______________` | `_______________` | `_______________` |
+| Xbox | `_______________` | `_______________` | `_______________` | `_______________` |
+| Nintendo | `_______________` | `_______________` | `_______________` | `_______________` |
+| `_______________` | `_______________` | `_______________` | `_______________` | `_______________` |
 
 ### Loyalty Programs & Rewards
 

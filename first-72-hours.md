@@ -9,7 +9,7 @@
 ### If the person is still alive but incapacitated:
 - [ ] Call 911 if not already done
 - [ ] Go to the hospital — be present
-- [ ] Ask the medical team: **"Is there a healthcare directive or DNR on file?"**
+- [ ] Ask the medical team, or expect to be asked: **"Is there a healthcare directive or DNR on file?"**
 - [ ] Check the [Medical Directives](#where-are-the-medical-directives) section below for their wishes
 - [ ] Contact the **Healthcare Power of Attorney** — this person makes medical decisions if the patient cannot
 - [ ] Contact immediate family members (see Emergency Contacts below)
